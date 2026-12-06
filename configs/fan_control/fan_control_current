@@ -1,0 +1,510 @@
+{
+  "__VERSION__": "276",
+  "FanControl": {
+    "Controls": [
+      {
+        "NickName": "CPU",
+        "Identifier": "/lpc/it8655e/control/0",
+        "IsHidden": false,
+        "Enable": true,
+        "SelectedFanCurve": {
+          "Name": "CPU"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": {
+          "Identifier": "/lpc/it8655e/fan/0"
+        },
+        "SelectedStart": 0,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 50,
+        "ManualControl": false,
+        "ForceApply": false,
+        "Calibration": [
+          [
+            0,
+            680,
+            false
+          ],
+          [
+            20,
+            682,
+            false
+          ],
+          [
+            30,
+            881,
+            false
+          ],
+          [
+            40,
+            1148,
+            false
+          ],
+          [
+            50,
+            1380,
+            false
+          ],
+          [
+            60,
+            1600,
+            false
+          ],
+          [
+            70,
+            1796,
+            false
+          ],
+          [
+            80,
+            1984,
+            false
+          ],
+          [
+            90,
+            2145,
+            false
+          ],
+          [
+            100,
+            2328,
+            false
+          ]
+        ]
+      },
+      {
+        "NickName": "PWM",
+        "Identifier": "/lpc/it8655e/control/1",
+        "IsHidden": false,
+        "Enable": true,
+        "SelectedFanCurve": {
+          "Name": "PWM"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": null,
+        "SelectedStart": 0,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 55,
+        "ManualControl": false,
+        "ForceApply": false,
+        "Calibration": []
+      },
+      {
+        "NickName": "DC",
+        "Identifier": "/lpc/it8655e/control/2",
+        "IsHidden": false,
+        "Enable": true,
+        "SelectedFanCurve": {
+          "Name": "DC"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": {
+          "Identifier": "/lpc/it8655e/fan/2"
+        },
+        "SelectedStart": 32,
+        "SelectedStop": 7,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 40,
+        "ManualControl": false,
+        "ForceApply": false,
+        "Calibration": [
+          [
+            1,
+            0,
+            false
+          ],
+          [
+            10,
+            602,
+            false
+          ],
+          [
+            20,
+            876,
+            false
+          ],
+          [
+            30,
+            1142,
+            false
+          ],
+          [
+            40,
+            1408,
+            false
+          ],
+          [
+            50,
+            1670,
+            false
+          ],
+          [
+            60,
+            1937,
+            false
+          ],
+          [
+            70,
+            2195,
+            false
+          ],
+          [
+            80,
+            2464,
+            false
+          ],
+          [
+            90,
+            2727,
+            false
+          ],
+          [
+            100,
+            3000,
+            false
+          ]
+        ]
+      },
+      {
+        "NickName": "GPU1",
+        "Identifier": "NVApiWrapper/0-GA106-A/control/0",
+        "IsHidden": false,
+        "Enable": true,
+        "SelectedFanCurve": {
+          "Name": "GPU"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": {
+          "Identifier": "NVApiWrapper/0-GA106-A/fan/0"
+        },
+        "SelectedStart": 9,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 50,
+        "ManualControl": false,
+        "ForceApply": false,
+        "Calibration": [
+          [
+            0,
+            1091,
+            false
+          ],
+          [
+            1,
+            1091,
+            false
+          ],
+          [
+            10,
+            1091,
+            false
+          ],
+          [
+            20,
+            1091,
+            false
+          ],
+          [
+            30,
+            1105,
+            false
+          ],
+          [
+            40,
+            1422,
+            false
+          ],
+          [
+            50,
+            1740,
+            false
+          ],
+          [
+            60,
+            2053,
+            false
+          ],
+          [
+            70,
+            2376,
+            false
+          ],
+          [
+            80,
+            2694,
+            false
+          ],
+          [
+            90,
+            2994,
+            false
+          ],
+          [
+            100,
+            3273,
+            false
+          ]
+        ]
+      },
+      {
+        "NickName": "GPU2",
+        "Identifier": "NVApiWrapper/0-GA106-A/control/1",
+        "IsHidden": false,
+        "Enable": true,
+        "SelectedFanCurve": {
+          "Name": "GPU"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": {
+          "Identifier": "NVApiWrapper/0-GA106-A/fan/1"
+        },
+        "SelectedStart": 9,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 50,
+        "ManualControl": false,
+        "ForceApply": false,
+        "Calibration": [
+          [
+            0,
+            1090,
+            false
+          ],
+          [
+            1,
+            1090,
+            false
+          ],
+          [
+            10,
+            1090,
+            false
+          ],
+          [
+            20,
+            1090,
+            false
+          ],
+          [
+            30,
+            1109,
+            false
+          ],
+          [
+            40,
+            1424,
+            false
+          ],
+          [
+            50,
+            1742,
+            false
+          ],
+          [
+            60,
+            2049,
+            false
+          ],
+          [
+            70,
+            2378,
+            false
+          ],
+          [
+            80,
+            2702,
+            false
+          ],
+          [
+            90,
+            3002,
+            false
+          ],
+          [
+            100,
+            3280,
+            false
+          ]
+        ]
+      }
+    ],
+    "CustomSensors": [],
+    "FanCurves": [
+      {
+        "Name": "CPU",
+        "IsHidden": false,
+        "CommandMode": 0,
+        "SelectedTempSource": {
+          "Identifier": "/amdcpu/0/temperature/2"
+        },
+        "Points": [
+          "50,25",
+          "60,45",
+          "72,65",
+          "85,100"
+        ],
+        "MaximumTemperature": 120,
+        "MinimumTemperature": 20,
+        "MaximumCommand": 100,
+        "HysteresisConfig": {
+          "ResponseTimeUp": 3,
+          "ResponseTimeDown": 3,
+          "HysteresisValueUp": 4,
+          "HysteresisValueDown": 4,
+          "IgnoreHysteresisAtLimits": true
+        }
+      },
+      {
+        "Name": "PWM",
+        "IsHidden": false,
+        "CommandMode": 0,
+        "SelectedTempSource": {
+          "Identifier": "NVApiWrapper/0-GA106-A/sensor/0"
+        },
+        "Points": [
+          "50,20",
+          "70,35",
+          "75,45",
+          "85,100"
+        ],
+        "MaximumTemperature": 120,
+        "MinimumTemperature": 20,
+        "MaximumCommand": 100,
+        "HysteresisConfig": {
+          "ResponseTimeUp": 5,
+          "ResponseTimeDown": 5,
+          "HysteresisValueUp": 5,
+          "HysteresisValueDown": 5,
+          "IgnoreHysteresisAtLimits": true
+        }
+      },
+      {
+        "Name": "DC",
+        "IsHidden": false,
+        "CommandMode": 0,
+        "SelectedTempSource": {
+          "Identifier": "/amdcpu/0/temperature/2"
+        },
+        "Points": [
+          "50,15",
+          "60,20",
+          "70,30",
+          "80,45",
+          "90,100"
+        ],
+        "MaximumTemperature": 120,
+        "MinimumTemperature": 20,
+        "MaximumCommand": 100,
+        "HysteresisConfig": {
+          "ResponseTimeUp": 5,
+          "ResponseTimeDown": 5,
+          "HysteresisValueUp": 3,
+          "HysteresisValueDown": 3,
+          "IgnoreHysteresisAtLimits": true
+        }
+      },
+      {
+        "Name": "GPU",
+        "IsHidden": false,
+        "CommandMode": 0,
+        "SelectedTempSource": {
+          "Identifier": "NVApiWrapper/0-GA106-A/sensor/0"
+        },
+        "Points": [
+          "50,30",
+          "60,50",
+          "75,65",
+          "85,100"
+        ],
+        "MaximumTemperature": 120,
+        "MinimumTemperature": 20,
+        "MaximumCommand": 100,
+        "HysteresisConfig": {
+          "ResponseTimeUp": 5,
+          "ResponseTimeDown": 5,
+          "HysteresisValueUp": 3,
+          "HysteresisValueDown": 3,
+          "IgnoreHysteresisAtLimits": true
+        }
+      }
+    ],
+    "FanSensors": [
+      {
+        "Identifier": "/lpc/it8655e/fan/0",
+        "IsHidden": false,
+        "NickName": "CPU"
+      },
+      {
+        "Identifier": "/lpc/it8655e/fan/1",
+        "IsHidden": false,
+        "NickName": "Fan #2"
+      },
+      {
+        "Identifier": "/lpc/it8655e/fan/2",
+        "IsHidden": false,
+        "NickName": "DC"
+      },
+      {
+        "Identifier": "NVApiWrapper/0-GA106-A/fan/0",
+        "IsHidden": false,
+        "NickName": "GPU1"
+      },
+      {
+        "Identifier": "NVApiWrapper/0-GA106-A/fan/1",
+        "IsHidden": false,
+        "NickName": "GPU2"
+      }
+    ],
+    "TemperatureSensors": []
+  },
+  "Sensors": {
+    "AdlxWrapperSettings": {
+      "Enabled": true
+    },
+    "DisabledPlugins": [],
+    "DisableStorageSensors": true,
+    "LibreHardwareMonitorSettings": {
+      "Controller": false,
+      "CPU": true,
+      "EmbeddedEC": true,
+      "GPU": true,
+      "Memory": false,
+      "Motherboard": true,
+      "PowerMonitor": false,
+      "PSU": false,
+      "Storage": false,
+      "StorageUpdateInterval": "00:01:00",
+      "ZeroRPMOverride": true
+    },
+    "NvAPIWrapperSettings": {
+      "Enabled": true,
+      "ZeroRPMOverride": true
+    }
+  },
+  "MainWindow": {
+    "Fahrenheit": false,
+    "HideCalibration": false,
+    "HideFanSpeedCards": true,
+    "HorizontalUIOrientation": false,
+    "PrimaryColor": "#FF607D8B",
+    "SecondaryColor": "#FFAEEA00",
+    "SelectedTheme": "",
+    "ShowHiddenCards": true,
+    "SyncThemeWithWindows": true,
+    "SyncTrayIconColorWithWindows": true,
+    "TrayIconColor": null,
+    "TrayIcons": []
+  }
+}
